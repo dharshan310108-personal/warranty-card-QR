@@ -1,1 +1,0 @@
-# warranty-card-QR
